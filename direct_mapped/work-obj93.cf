@@ -1,0 +1,7 @@
+v 4
+file . "src/cache_direct_mapped.vhd" "0853a400201b73b6737fbfb4e214a91cb4e52d8f" "20250504030800.723":
+  entity cache_direct_mapped at 1( 0) + 0 on 143;
+  architecture behavioral of cache_direct_mapped at 26( 822) + 0 on 144;
+file . "test/cache_direct_mapped_tb.vhd" "c214195634ca740d51212642209fcd95977bbbc6" "20250504030800.725":
+  entity cache_direct_mapped_tb at 1( 0) + 0 on 145;
+  architecture behavioral of cache_direct_mapped_tb at 9( 160) + 0 on 146;

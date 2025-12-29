@@ -1,0 +1,7 @@
+v 4
+file . "src/cache_4way_associative.vhd" "245ca32817f7d148f9b1dd025b69b04e146cdc79" "20250505120809.684":
+  entity cache_4way_associative at 1( 0) + 0 on 135;
+  architecture behavioral of cache_4way_associative at 25( 902) + 0 on 136;
+file . "test/cache_4way_associative_tb.vhd" "074c48e358f6cb8073f904f55a13d786e0985242" "20250505120809.691":
+  entity cache_4way_associative_tb at 1( 0) + 0 on 137;
+  architecture behavioral of cache_4way_associative_tb at 9( 166) + 0 on 138;
